@@ -1,0 +1,246 @@
+/* ==============================
+   Google Fonts Import
+   ============================== */
+
+/* Oswald font import kiya – headings ke liye use hoga */
+@import url(https://fonts.googleapis.com/css?family=Oswald:300,400,700);
+
+/* Source Sans Pro font import kiya – paragraphs aur body text ke liye use hoga */
+@import url(https://fonts.googleapis.com/css?family=Source+Sans+Pro:200,300,400,600,700,900,200italic,300italic,400italic,600italic,700italic,900italic);
+
+
+/* ==============================
+   Root Variables
+   ============================== */
+
+/* :root selector me variables define kiye gaye hain
+   jisse styling maintain aur reuse karna easy ho jaata hai */
+:root {
+    --font-oswald: 'Oswald', sans-serif;          /* Headings ke liye font */
+    --font-source-sans: 'Source Sans Pro', sans-serif; /* Paragraphs ke liye font */
+
+    --color-black: #000;  /* Black color variable */
+    --color-white: #fff;  /* White color variable */
+    --color-gray: #f2f2f2; /* Light gray background */
+
+    --padding-section: 60px; /* Bade sections ke liye padding */
+    --padding-small: 30px;   /* Chhote sections ke liye padding */
+
+    --font-size-h1: 24px; /* h1 font size */
+    --font-size-h2: 70px; /* h2 font size */
+    --font-size-h3: 14px; /* h3 font size */
+    --font-size-p: 14px;  /* paragraph font size */
+
+    --line-height-p: 24px; /* paragraph line height (spacing) */
+
+    --letter-spacing-h2: 10px; /* h2 letters ke beech spacing */
+    --letter-spacing-h3: 8px;  /* h3 letters ke beech spacing */
+
+    --overlay-opacity: 0.7; /* Overlay transparency (agar overlay add karna ho) */
+}
+
+
+/* ==============================
+   Main Container
+   ============================== */
+
+/* Page ka main wrapper 100% width le raha hai aur padding 0 rakha */
+#main {
+    width: 100%;
+    padding: 0;
+}
+
+
+/* ==============================
+   Utility Classes
+   ============================== */
+
+/* Top margin dene ke liye ek helper class */
+.margin-top-10 {
+    padding-top: 10px;
+}
+
+
+/* ==============================
+   Parallax Section Headings
+   ============================== */
+
+/* h1 style (small heading) */
+#parallax-gfg h1 {
+    font-family: var(--font-oswald); /* Oswald font */
+    font-size: var(--font-size-h1);  /* Font size 24px */
+    font-weight: 400;                /* Normal weight */
+    text-transform: uppercase;       /* Capital letters */
+    color: var(--color-black);       /* Black text */
+    padding: 0;
+    margin: 0;
+}
+
+/* h2 style (main big heading) */
+#parallax-gfg h2 {
+    font-family: var(--font-oswald);
+    font-size: var(--font-size-h2);          /* 70px large font */
+    letter-spacing: var(--letter-spacing-h2);/* Letters ke beech 10px gap */
+    text-align: center;                      /* Center align */
+    font-weight: 400;
+    text-transform: uppercase;               /* All caps */
+    color: var(--color-white);               /* White color */
+    z-index: 10;                             /* Layer stack me upar lana (⚠️ kaam tab karega jab position set ho) */
+    opacity: 0.9;                            /* Thoda transparent (90%) */
+}
+
+/* h3 style (subheading) */
+#parallax-gfg h3 {
+    font-family: var(--font-oswald);
+    font-size: var(--font-size-h3);          /* 14px small font */
+    letter-spacing: var(--letter-spacing-h3);/* 8px gap */
+    font-weight: 400;
+    text-transform: uppercase;
+    color: var(--color-black);
+}
+
+
+/* ==============================
+   Paragraph Styling
+   ============================== */
+
+#parallax-gfg p {
+    font-family: var(--font-source-sans); /* Source Sans Pro font */
+    font-weight: 400;
+    font-size: var(--font-size-p);        /* 14px */
+    line-height: var(--line-height-p);    /* 24px spacing for readability */
+}
+
+/* Paragraph ka pehla character special style (Drop cap effect) */
+.first-character {
+    font-weight: 400;
+    float: left;           /* Side me align ho, baaki text wrap kare */
+    font-size: 84px;       /* Large size */
+    line-height: 64px;
+    padding-top: 4px;
+    padding-right: 8px;
+    padding-left: 3px;
+    font-family: var(--font-source-sans);
+}
+
+
+/* ==============================
+   Title Section
+   ============================== */
+
+/* Title block styling */
+#parallax-gfg .title {
+    background: var(--color-white);    /* White background */
+    padding: var(--padding-section);   /* Large padding */
+    margin: 0 auto;                    /* Center block */
+    text-align: center;                /* Text center aligned */
+}
+
+/* Title ke andar h1 ke liye aur customization */
+#parallax-gfg .title h1 {
+    font-size: 35px;                   /* Bigger heading */
+    letter-spacing: var(--letter-spacing-h3); /* Letter spacing 8px */
+}
+
+
+/* ==============================
+   Content Block
+   ============================== */
+
+/* White content block */
+#parallax-gfg .block {
+    background: var(--color-white);
+    padding: var(--padding-section); /* Large padding */
+    width: 350px;                    /* Fixed width */
+    margin: 0 auto;                  /* Center align */
+    text-align: justify;             /* Text dono side align */
+}
+
+
+/* ==============================
+   Parallax Background Sections
+   ============================== */
+
+/* Common parallax background styling */
+#parallax-gfg .parallax-one,
+#parallax-gfg .parallax-two,
+#parallax-gfg .parallax-three {
+    padding-top: 200px;              /* Top space for text */
+    padding-bottom: 200px;           /* Bottom space for text */
+    overflow: hidden;                /* Extra content hidden */
+    position: relative;              /* Positioning context */
+    width: 100%;                     /* Full width */
+    background-attachment: fixed;    /* Parallax scrolling effect */
+    background-size: cover;          /* Image cover full area */
+    background-repeat: no-repeat;    /* No repeat */
+    background-position: center;     /* Center align image */
+}
+
+/* Specific background images for each section */
+#parallax-gfg .parallax-one {
+    background-image: url('https://plus.unsplash.com/premium_photo-1663100722417-6e36673fe0ed?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+}
+
+#parallax-gfg .parallax-two {
+    background-image: url('https://images.unsplash.com/photo-1518773553398-650c184e0bb3?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+}
+
+#parallax-gfg .parallax-three {
+    background-image: url('https://plus.unsplash.com/premium_photo-1683121696175-d05600fefb85?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+}
+
+
+/* ==============================
+   Line Break (divider)
+   ============================== */
+
+#parallax-gfg .line-break {
+    border-bottom: 1px solid var(--color-black); /* Black line */
+    width: 150px;   /* Fixed length */
+    margin: 0 auto; /* Centered */
+}
+
+
+/* ==============================
+   Responsive Design (Media Queries)
+   ============================== */
+
+/* Tablet devices (768px – 959px) */
+@media screen and (max-width: 959px) and (min-width: 768px) {
+    #parallax-gfg .block {
+        padding: 40px;   /* Reduce padding */
+        width: 620px;    /* Wider block for tablets */
+    }
+}
+
+/* Mobile devices (<= 767px) */
+@media screen and (max-width: 767px) {
+    #parallax-gfg .block {
+        padding: var(--padding-small); /* Small padding */
+        width: 420px;                  /* Narrower width */
+    }
+
+    #parallax-gfg h2 {
+        font-size: 30px; /* Smaller font size for headings */
+    }
+
+    #parallax-gfg .parallax-one,
+    #parallax-gfg .parallax-two,
+    #parallax-gfg .parallax-three {
+        padding-top: 100px;   /* Reduce spacing */
+        padding-bottom: 100px;
+    }
+}
+
+/* Extra small mobile devices (<= 479px) */
+@media screen and (max-width: 479px) {
+    #parallax-gfg .block {
+        padding: 30px 15px; /* Even smaller padding */
+        width: 290px;       /* Compact width */
+    }
+
+    #parallax-gfg .title h1 {
+        font-size: 25px;    /* Smaller title */
+        letter-spacing: var(--letter-spacing-h3); 
+    }
+}
